@@ -19,3 +19,5 @@ snapshot_time,app_id,score,ratings,reviews,stars_1,stars_2,stars_3,stars_4,stars
 2026-11-23 13:30:40,com.moveinsync.driver.lite,4.25,722,112,86,28,28,50,526,Varies with device,"100,000+"
 2026-11-30 14:14:53,com.moveinsync.ets,4.642851,116594,23883,7425,862,1174,6998,100130,12.23.0,"1,000,000+"
 2026-11-30 14:14:54,com.moveinsync.driver.lite,4.24,723,111,86,28,28,57,519,Varies with device,"100,000+"
+2026-12-07 14:01:33,com.moveinsync.ets,4.640614,116736,23903,7519,864,1197,6883,100268,12.24.0,"1,000,000+"
+2026-12-07 14:01:34,com.moveinsync.driver.lite,4.24,728,111,87,29,29,58,523,Varies with device,"100,000+"
